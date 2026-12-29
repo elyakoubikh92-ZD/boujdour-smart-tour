@@ -1,0 +1,57 @@
+
+/* إعدادات عامة للموقع */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* تصميم الصفحة */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f8;
+    color: #173b4d;
+    line-height: 1.8;
+}
+
+/* رأس الموقع */
+header {
+    background: linear-gradient(135deg, #075b78, #16a6a6);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* المحتوى الرئيسي */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* الأقسام */
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+/* أسفل الموقع */
+footer {
+    background-color: #123b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
