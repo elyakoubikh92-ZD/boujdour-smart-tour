@@ -54,4 +54,29 @@ footer {
     color: white;
     text-align: center;
     padding: 20px;
+
+/* تصميم القائمة الرئيسية */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    background-color: #064b63;
+}
+
+/* تصميم روابط القائمة */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* عند مرور المؤشر على الرابط */
+nav a:hover {
+    color: #ffd166;
+}
+
 }
