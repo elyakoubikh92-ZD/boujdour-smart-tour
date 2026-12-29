@@ -1,45 +1,94 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>BOUJDOUR SMART TOUR</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOUJDOUR SMART TOUR | اكتشف بوجدور</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf6ee;--ink:#12263a;--sea:#00677a;--sand:#f2b85c;--card:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1622;--ink:#eef3f4;--sea:#63c7d1;--card:#16273a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.8 Tajawal,Tahoma,sans-serif}
+h1,h2{font-family:'Reem Kufi',Tahoma,sans-serif;line-height:1.3;margin:0 0 .6em}
+nav{position:sticky;top:8px;z-index:1000;max-width:760px;margin:8px auto;background:var(--card);border-radius:30px;box-shadow:0 4px 18px #0003;display:flex;flex-wrap:wrap;gap:2px 20px;justify-content:center;padding:8px 16px}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}nav a:hover{color:var(--sea)}
+header{position:relative;overflow:hidden;margin:16px;border-radius:28px;min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 20px 130px;color:#12263a;background:radial-gradient(circle at 50% 88%,#fff3c4 0 60px,transparent 62px),linear-gradient(#8fd0dc,#fbe0b0 75%,#f2a46a)}
+header h1{font-size:clamp(2.2rem,8vw,5rem);direction:ltr}header p{max-width:30em}
+.btn{display:inline-block;background:#12263a;color:#fff;padding:10px 28px;border-radius:30px;text-decoration:none;font-weight:700;border:0;font-family:inherit;font-size:1rem;cursor:pointer}
+header svg{position:absolute;bottom:0;left:0;width:100%;height:90px}
+section{max-width:1000px;margin:auto;padding:60px 20px}
+h2{color:var(--sea);font-size:2.2rem;text-align:center}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.list div{background:var(--card);padding:22px;border-radius:40px 8px 8px 8px;border-bottom:5px solid var(--sand)}h3{margin:0;color:var(--sea)}
+iframe{width:100%;height:420px;border:6px solid var(--card);border-radius:28px}
+#chat{max-width:640px;margin:auto;background:var(--card);border-radius:28px;padding:20px;box-shadow:0 8px 28px #0002}
+#log{height:240px;overflow:auto}
+#log p{margin:6px 0;padding:6px 16px;border-radius:18px;width:fit-content;max-width:85%;background:var(--bg)}
+#log p.me{background:#00677a;color:#fff;margin-inline-start:auto}
+.q{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.q button{background:none;border:1px solid var(--sea);color:var(--ink);border-radius:20px;padding:4px 14px;font:inherit;cursor:pointer}
+form{display:flex;gap:8px}input{flex:1;min-width:0;padding:10px 16px;font:inherit;border:1px solid var(--sea);border-radius:30px;background:var(--bg);color:var(--ink)}
+footer{text-align:center;padding:24px;background:#12263a;color:#fff}
+:focus-visible{outline:3px solid var(--sea)}
+</style>
 </head>
-
 <body>
+<nav><a href="#home">الرئيسية</a><a href="#discover">اكتشف بوجدور</a><a href="#coast">المؤهلات الساحلية</a><a href="#map">الخريطة السياحية</a><a href="#assistant">المساعد الذكي</a></nav>
 
-   
-<header>
-    <nav>
-        <a href="#home">الرئيسية</a>
-        <a href="#discover">اكتشف بوجدور</a>
-        <a href="#coast">المؤهلات الساحلية</a>
-        <a href="#map">الخريطة السياحية</a>
-        <a href="#assistant">المساعد الذكي</a>
-    </nav>
-
-    <h1>BOUJDOUR SMART TOUR</h1>
-    <p>اكتشف بوجدور، واكتشف جمال ساحلها</p>
+<header id="home">
+  <h1>BOUJDOUR SMART TOUR</h1>
+  <p>اكتشف بوجدور، واكتشف جمال ساحلها. منصة سياحية تعليمية تساعدك على التعرف على المدينة ومؤهلاتها.</p>
+  <a class="btn" href="#discover">ابدأ الجولة</a>
+  <svg viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--bg)" d="M0 40Q150 0 300 40T600 40T900 40T1200 40V80H0Z"/></svg>
 </header>
 
+<main>
+<section id="discover">
+  <h2>اكتشف بوجدور</h2>
+  <p>بوجدور مدينة هادئة تطل على المحيط الأطلسي، تجمع بين امتداد الصحراء وزرقة البحر. اشتهر رأس بوجدور في تاريخ الملاحة، إذ كان البحارة الأوروبيون يهابون تجاوزه حتى عبره البحار البرتغالي جيل إيانيس سنة 1434.</p>
+</section>
 
-    <main>
-        <section>
-            <h2>مرحباً بكم في بوجدور</h2>
-            <p>
-                منصة سياحية تعليمية ذكية تساعد الزوار
-                على اكتشاف مدينة بوجدور ومؤهلاتها الساحلية.
-            </p>
-        </section>
-    </main>
+<section id="coast">
+  <h2>المؤهلات الساحلية</h2>
+  <div class="list">
+    <div><h3>منارة بوجدور</h3><p>معلمة بارزة على الساحل ورمز من رموز المدينة.</p></div>
+    <div><h3>الصيد البحري</h3><p>ميناء الصيد نشاط أساسي يعرّف الزائر بحياة البحارة.</p></div>
+    <div><h3>الشواطئ</h3><p>فضاءات مفتوحة للمشي والاستجمام والاستمتاع بغروب الشمس.</p></div>
+    <div><h3>الرياضات البحرية</h3><p>الرياح والأمواج تمنح الساحل إمكانيات لرياضات مثل ركوب الأمواج.</p></div>
+  </div>
+</section>
 
-    <footer>
-        <p>BOUJDOUR SMART TOUR - مشروع قيد التطوير</p>
-    </footer>
+<section id="map">
+  <h2>الخريطة السياحية</h2>
+  <iframe title="خريطة بوجدور" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-14.54%2C26.09%2C-14.43%2C26.17&layer=mapnik&marker=26.126%2C-14.485"></iframe>
+</section>
 
+<section id="assistant">
+  <h2>المساعد الذكي</h2>
+  <div id="chat">
+    <div id="log" aria-live="polite"><p>مرحباً! اسألني عن المنارة أو الشواطئ أو الصيد أو الموقع.</p></div>
+    <div class="q"><button>ما هي المنارة؟</button><button>أين الشواطئ؟</button><button>ماذا عن الصيد؟</button><button>أين تقع بوجدور؟</button></div>
+    <form id="f"><input id="i" aria-label="سؤالك" placeholder="اكتب سؤالك هنا"><button class="btn">إرسال</button></form>
+  </div>
+</section>
+</main>
+<footer>BOUJDOUR SMART TOUR © 2026</footer>
+
+<script>
+const answers=[
+ [/منار/,"منارة بوجدور من أبرز معالم المدينة، وتطل على المحيط الأطلسي."],
+ [/شاط|شواط|سباح/,"تتوفر بوجدور على ساحل أطلسي جميل. انتبه لقوة الأمواج واسأل السكان عن الأماكن الآمنة للسباحة."],
+ [/صيد|سمك|ميناء/,"الصيد البحري نشاط مهم في بوجدور، ويمكنك زيارة محيط الميناء."],
+ [/أين|اين|موقع|خريط/,"تقع بوجدور على الساحل الأطلسي جنوب العيون. انظر قسم الخريطة السياحية."],
+ [/تاريخ|رأس/,"عبر البحار البرتغالي جيل إيانيس رأس بوجدور سنة 1434."]
+];
+const log=document.getElementById('log'),input=document.getElementById('i');
+function add(t,c){const p=document.createElement('p');p.textContent=t;p.className=c||'';log.appendChild(p);log.scrollTop=log.scrollHeight}
+function ask(t){if(!t.trim())return;add(t,'me');const a=answers.find(x=>x[0].test(t));add(a?a[1]:"لا أملك جواباً بعد. جرّب السؤال عن المنارة أو الشواطئ أو الصيد أو الموقع.")}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();ask(input.value);input.value=''};
+document.querySelectorAll('.q button').forEach(b=>b.onclick=()=>ask(b.textContent));
+</script>
 </body>
 </html>
+
